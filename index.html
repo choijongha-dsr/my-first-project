@@ -538,7 +538,7 @@ function findMiddleWire(wireDia, grade, tsEff, isGalvanized = false) {
     const targetTs = tsEff > 0 && tsEff < 500 ? tsEff * 10 : (tsEff || 0);
     const tsKgf = targetTs > 500 ? targetTs / 10 : targetTs;
     // TS별 감면율 최소 기준 (데이터 p25 기반) — 필터에서도 사용하기 위해 먼저 계산
-    const rrFloor = tsKgf >= 230 ? 88 : tsKgf >= 225 ? 87 : tsKgf >= 220 ? 86 : tsKgf >= 215 ? 85 : tsKgf >= 210 ? 84 : 82;
+    const rrFloor = tsKgf >= 215 ? 88 : tsKgf >= 210 ? 84 : 82;
 
     // G/U 구분하여 해당 도금 이력만 사용 (G면 72계 제외)
     const coatFiltered = AS.tsGradeData.filter(e => {
