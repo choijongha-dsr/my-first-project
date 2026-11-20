@@ -1,0 +1,6640 @@
+{
+  "0.23": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.24": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.27": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.28": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.29": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.3": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.31": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.32": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.33": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.34": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.35": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.36": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.37": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.38": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.39": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.4": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.41": [
+    {
+      "machine": "습식",
+      "ratio": 0.9934
+    },
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.0066
+    }
+  ],
+  "0.42": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.43": [
+    {
+      "machine": "습식",
+      "ratio": 0.9895
+    },
+    {
+      "machine": "12\"X17D-2",
+      "ratio": 0.0105
+    }
+  ],
+  "0.44": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.45": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.46": [
+    {
+      "machine": "습식",
+      "ratio": 0.9919
+    },
+    {
+      "machine": "12\"X17D-2",
+      "ratio": 0.0081
+    }
+  ],
+  "0.47": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.48": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.49": [
+    {
+      "machine": "습식",
+      "ratio": 0.9791
+    },
+    {
+      "machine": "12\"X17D-2",
+      "ratio": 0.0209
+    }
+  ],
+  "0.5": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.51": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.52": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.53": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.54": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.55": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.56": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.57": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.58": [
+    {
+      "machine": "습식",
+      "ratio": 0.9962
+    },
+    {
+      "machine": "12\"X17D-1",
+      "ratio": 0.0038
+    }
+  ],
+  "0.59": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.6": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.61": [
+    {
+      "machine": "습식",
+      "ratio": 0.9941
+    },
+    {
+      "machine": "16\"X16D-3",
+      "ratio": 0.0059
+    }
+  ],
+  "0.62": [
+    {
+      "machine": "습식",
+      "ratio": 0.9894
+    },
+    {
+      "machine": "16\"X16D-2",
+      "ratio": 0.0075
+    },
+    {
+      "machine": "16\"X16D-3",
+      "ratio": 0.0031
+    }
+  ],
+  "0.63": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.64": [
+    {
+      "machine": "습식",
+      "ratio": 0.9948
+    },
+    {
+      "machine": "16\"X16D-2",
+      "ratio": 0.0052
+    }
+  ],
+  "0.65": [
+    {
+      "machine": "습식",
+      "ratio": 0.9473
+    },
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.0483
+    },
+    {
+      "machine": "16\"X16D-3",
+      "ratio": 0.0044
+    }
+  ],
+  "0.66": [
+    {
+      "machine": "습식",
+      "ratio": 1.0
+    }
+  ],
+  "0.67": [
+    {
+      "machine": "습식",
+      "ratio": 0.8875
+    },
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.1028
+    },
+    {
+      "machine": "16\"X16D-1",
+      "ratio": 0.0051
+    },
+    {
+      "machine": "16\"X16D-3",
+      "ratio": 0.0046
+    }
+  ],
+  "0.68": [
+    {
+      "machine": "습식",
+      "ratio": 0.7771
+    },
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.2229
+    }
+  ],
+  "0.69": [
+    {
+      "machine": "습식",
+      "ratio": 0.796
+    },
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.204
+    }
+  ],
+  "0.7": [
+    {
+      "machine": "습식",
+      "ratio": 0.5479
+    },
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.4521
+    }
+  ],
+  "0.71": [
+    {
+      "machine": "습식",
+      "ratio": 0.5672
+    },
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.4328
+    }
+  ],
+  "0.72": [
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.63
+    },
+    {
+      "machine": "습식",
+      "ratio": 0.3575
+    },
+    {
+      "machine": "16\"X16D-2",
+      "ratio": 0.0126
+    }
+  ],
+  "0.73": [
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.8017
+    },
+    {
+      "machine": "습식",
+      "ratio": 0.1983
+    }
+  ],
+  "0.74": [
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.7534
+    },
+    {
+      "machine": "습식",
+      "ratio": 0.2466
+    }
+  ],
+  "0.75": [
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.7918
+    },
+    {
+      "machine": "습식",
+      "ratio": 0.2024
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.0057
+    }
+  ],
+  "0.76": [
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.8003
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.1115
+    },
+    {
+      "machine": "습식",
+      "ratio": 0.0556
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.0326
+    }
+  ],
+  "0.77": [
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.825
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.1421
+    },
+    {
+      "machine": "습식",
+      "ratio": 0.0181
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.0148
+    }
+  ],
+  "0.78": [
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.69
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.1945
+    },
+    {
+      "machine": "습식",
+      "ratio": 0.0697
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.0458
+    }
+  ],
+  "0.79": [
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.5089
+    },
+    {
+      "machine": "습식",
+      "ratio": 0.2473
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.1894
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.0545
+    }
+  ],
+  "0.8": [
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.6886
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.2259
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.0855
+    }
+  ],
+  "0.81": [
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.7898
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.1762
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.034
+    }
+  ],
+  "0.82": [
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.7193
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.1975
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.0495
+    },
+    {
+      "machine": "습식",
+      "ratio": 0.0336
+    }
+  ],
+  "0.83": [
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.5482
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.3194
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.1037
+    },
+    {
+      "machine": "습식",
+      "ratio": 0.0286
+    }
+  ],
+  "0.84": [
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.6417
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.2049
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.1346
+    },
+    {
+      "machine": "습식",
+      "ratio": 0.018
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.0009
+    }
+  ],
+  "0.85": [
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.5446
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.2736
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.0989
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.074
+    },
+    {
+      "machine": "습식",
+      "ratio": 0.0089
+    }
+  ],
+  "0.86": [
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.517
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.2225
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.1497
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.1109
+    }
+  ],
+  "0.87": [
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.3428
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.2893
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.2889
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.0791
+    }
+  ],
+  "0.88": [
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.4089
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.3748
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.1555
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.0608
+    }
+  ],
+  "0.89": [
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.3984
+    },
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.2558
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.2028
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.1431
+    }
+  ],
+  "0.9": [
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.5326
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.1967
+    },
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.1576
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.113
+    }
+  ],
+  "0.91": [
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.34
+    },
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.2317
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.2283
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.1888
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0112
+    }
+  ],
+  "0.92": [
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.3487
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.2543
+    },
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.2124
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.1846
+    }
+  ],
+  "0.93": [
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.3652
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.3254
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.2045
+    },
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.0942
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0107
+    }
+  ],
+  "0.94": [
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.4288
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.2445
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.193
+    },
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.1338
+    }
+  ],
+  "0.95": [
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.6072
+    },
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.1545
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.1406
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.0976
+    }
+  ],
+  "0.96": [
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.562
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.1628
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.1604
+    },
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.0793
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0356
+    }
+  ],
+  "0.97": [
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.5758
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.2035
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.18
+    },
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.0231
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0176
+    }
+  ],
+  "0.98": [
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.6412
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.179
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.1124
+    },
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.0451
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0223
+    }
+  ],
+  "0.99": [
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.4038
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.3984
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.1891
+    },
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.0086
+    }
+  ],
+  "1.0": [
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.4257
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.4041
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.1134
+    },
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.0297
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0254
+    },
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.0016
+    }
+  ],
+  "1.01": [
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.6376
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.2375
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.0693
+    },
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.0432
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0084
+    },
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.004
+    }
+  ],
+  "1.02": [
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.3851
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.3138
+    },
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.2077
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0726
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.0208
+    }
+  ],
+  "1.03": [
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.5491
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.2474
+    },
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.0889
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0837
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.022
+    },
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.0088
+    }
+  ],
+  "1.04": [
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.3483
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.2297
+    },
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.2181
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.1104
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0706
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0131
+    },
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.0097
+    }
+  ],
+  "1.05": [
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.3843
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.2846
+    },
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.2257
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.0484
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0296
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0263
+    },
+    {
+      "machine": "10\"X12H (C)",
+      "ratio": 0.001
+    }
+  ],
+  "1.06": [
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.2907
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.2589
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.2589
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.1584
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0331
+    }
+  ],
+  "1.07": [
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.3177
+    },
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.3101
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.2968
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0597
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.0109
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0048
+    }
+  ],
+  "1.08": [
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.3524
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.2775
+    },
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.2161
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.1253
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.0198
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0051
+    },
+    {
+      "machine": "14\"X12H (B)",
+      "ratio": 0.0039
+    }
+  ],
+  "1.09": [
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.4066
+    },
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.2529
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.1547
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.1029
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0532
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.0298
+    }
+  ],
+  "1.1": [
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.483
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.2648
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.1024
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.0758
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0603
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0137
+    }
+  ],
+  "1.11": [
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.421
+    },
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.2111
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.1448
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.1187
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0714
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.033
+    }
+  ],
+  "1.12": [
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.2682
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.2139
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.197
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.1816
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.1134
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.026
+    }
+  ],
+  "1.13": [
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.4395
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.1865
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.1503
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.1174
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.0556
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0507
+    }
+  ],
+  "1.14": [
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.435
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.207
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.1293
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0966
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.0734
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0541
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0046
+    }
+  ],
+  "1.15": [
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.2749
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.174
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.1552
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.1478
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.1209
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.1153
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0118
+    }
+  ],
+  "1.16": [
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.3548
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.2053
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.1999
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.114
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.0988
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0272
+    }
+  ],
+  "1.17": [
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.2901
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.2247
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.1404
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.1367
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.1031
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.0629
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0421
+    }
+  ],
+  "1.18": [
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.3506
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.214
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.1541
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.1056
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.1037
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.0556
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0153
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.001
+    }
+  ],
+  "1.19": [
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.2394
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.2329
+    },
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.2144
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.1476
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.0851
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.046
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0345
+    }
+  ],
+  "1.2": [
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.271
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.1975
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.1862
+    },
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.1723
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0789
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.0552
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.0389
+    }
+  ],
+  "1.21": [
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.2544
+    },
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.2228
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.1912
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.1281
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.1074
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0796
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.0165
+    }
+  ],
+  "1.22": [
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.3367
+    },
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.1887
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.1847
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.1372
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0857
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.0463
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.0206
+    }
+  ],
+  "1.23": [
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.2616
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.219
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.1893
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.1558
+    },
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.1368
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.0356
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.0019
+    }
+  ],
+  "1.24": [
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.2917
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.2286
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.2062
+    },
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.0928
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0747
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.0728
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.0204
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0128
+    }
+  ],
+  "1.25": [
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.2887
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.2696
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.1676
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.1648
+    },
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.071
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.0321
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0062
+    }
+  ],
+  "1.26": [
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.291
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.2532
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.2417
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.1325
+    },
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.0466
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.0255
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0064
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0025
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.0004
+    }
+  ],
+  "1.27": [
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.3135
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.2381
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.2098
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.1145
+    },
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.0862
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.0174
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0153
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0046
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.0007
+    }
+  ],
+  "1.28": [
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.9445
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.0239
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0158
+    },
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.0058
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0055
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0027
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0007
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0007
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0003
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.0002
+    }
+  ],
+  "1.29": [
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.3331
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.2518
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.1283
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.1204
+    },
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.0671
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0583
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.0208
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0085
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0069
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.0036
+    },
+    {
+      "machine": "12\"X11H (A)",
+      "ratio": 0.0011
+    }
+  ],
+  "1.3": [
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.39
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.2068
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.195
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0906
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.0361
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0322
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0269
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0129
+    },
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.005
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0046
+    }
+  ],
+  "1.31": [
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.3434
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.2712
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.1054
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.1013
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0802
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.0396
+    },
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.0255
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.018
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0111
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0025
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0017
+    }
+  ],
+  "1.32": [
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.2882
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.226
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.155
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.1143
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0759
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.0758
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0191
+    },
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.0184
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.017
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.0104
+    }
+  ],
+  "1.33": [
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.2803
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.2282
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.2036
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.1034
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.0728
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0639
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0317
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0083
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0078
+    }
+  ],
+  "1.34": [
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.2178
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.2126
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.2026
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.1505
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0664
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0551
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0442
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0213
+    },
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.0156
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0132
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.0006
+    }
+  ],
+  "1.35": [
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.3392
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.1496
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.149
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.126
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0701
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.0561
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0519
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0269
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0208
+    },
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.0061
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0042
+    }
+  ],
+  "1.36": [
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.2246
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.222
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.199
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.1177
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0824
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0797
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0334
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0132
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0111
+    },
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.0099
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0061
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.001
+    }
+  ],
+  "1.37": [
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.3264
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.2094
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.1332
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0876
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0623
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0574
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.056
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.0413
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0108
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0085
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0061
+    },
+    {
+      "machine": "16\"X12H-1 (C)",
+      "ratio": 0.001
+    }
+  ],
+  "1.38": [
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.181
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.1594
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.1512
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.1392
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.1347
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.1312
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.0659
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.03
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0074
+    }
+  ],
+  "1.39": [
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.2285
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.1485
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.1091
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.1071
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.1018
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.0973
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0964
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0776
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0243
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0061
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0033
+    }
+  ],
+  "1.4": [
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.2023
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.1863
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.1418
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.1381
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.1023
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.092
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.0733
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0429
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0114
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0072
+    },
+    {
+      "machine": "16\"X11H-3(B)",
+      "ratio": 0.0024
+    }
+  ],
+  "1.41": [
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.3085
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.2525
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.1025
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0928
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0628
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0577
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0519
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0466
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0186
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0061
+    }
+  ],
+  "1.42": [
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.295
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.2225
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.1262
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.0925
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.091
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0848
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0464
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0274
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0074
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0055
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0012
+    }
+  ],
+  "1.43": [
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.2516
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.174
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.1643
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.1156
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.1018
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.0962
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0453
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0232
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0172
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0057
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.005
+    }
+  ],
+  "1.44": [
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.1677
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.1503
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.15
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.1384
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.1125
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.105
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0746
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0578
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0286
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0151
+    }
+  ],
+  "1.45": [
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.2866
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.133
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.1192
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.1066
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0922
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0782
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0731
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.0702
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0303
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0075
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.003
+    }
+  ],
+  "1.46": [
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.1948
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.1761
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.137
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.1031
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0978
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0907
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0841
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0757
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0161
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0159
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0078
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0011
+    }
+  ],
+  "1.47": [
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.2691
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.1586
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.122
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.1132
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.0883
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0819
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0797
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0588
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0284
+    }
+  ],
+  "1.48": [
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.2741
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.2037
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.2028
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.1364
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0503
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0393
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0367
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.0363
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0173
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0031
+    }
+  ],
+  "1.49": [
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.2298
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.1796
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.1533
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.1384
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.0874
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0567
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0492
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0312
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.026
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0169
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0152
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.0135
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0026
+    }
+  ],
+  "1.5": [
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.1954
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.1336
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.1189
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.114
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.103
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0826
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.0775
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0713
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0698
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0157
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0137
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0047
+    }
+  ],
+  "1.51": [
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.2262
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.207
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.1507
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.1489
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.0697
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0623
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0494
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.0386
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0178
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0159
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0081
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0054
+    }
+  ],
+  "1.52": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.2485
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.2113
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.1889
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.1498
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.073
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0376
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.0366
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0212
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.0161
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.013
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0039
+    }
+  ],
+  "1.53": [
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.2681
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.214
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.1622
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.1288
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0889
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.054
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0294
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.0263
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0206
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0049
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.0028
+    }
+  ],
+  "1.54": [
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.2637
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.1645
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.1424
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.1365
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0618
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.0595
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.0479
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0406
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0228
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0201
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0152
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0139
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0112
+    }
+  ],
+  "1.55": [
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.2791
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.1398
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.1359
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.1238
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0853
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.0533
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0517
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0499
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0478
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0146
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0092
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0076
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0019
+    }
+  ],
+  "1.56": [
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.2463
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.2165
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.1552
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.1386
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.0871
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.0382
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0296
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0258
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.021
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0198
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0101
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0062
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.0056
+    }
+  ],
+  "1.57": [
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.3055
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.2206
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.1665
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.1438
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.0493
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0344
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0297
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0241
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0189
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0029
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0029
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.0013
+    }
+  ],
+  "1.58": [
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.3577
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.1341
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.1332
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.1097
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0977
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0894
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0236
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0162
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0161
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0096
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.005
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0046
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.003
+    }
+  ],
+  "1.59": [
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.2959
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.209
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.1441
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0815
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.0646
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0628
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0501
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0485
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0191
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.016
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.0086
+    }
+  ],
+  "1.6": [
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.3052
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.2831
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.2318
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0551
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0404
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0253
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.0171
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0167
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.0165
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0088
+    }
+  ],
+  "1.61": [
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.2583
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.1933
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.1574
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.1566
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0656
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0469
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0385
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.0286
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0278
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0163
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.0055
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0051
+    }
+  ],
+  "1.62": [
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.6055
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.1237
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0923
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0434
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0348
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.0275
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0135
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.0133
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0121
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0104
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0077
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0069
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.0052
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0038
+    }
+  ],
+  "1.63": [
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.5052
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.1582
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0846
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0819
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0602
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0432
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0178
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0167
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.0101
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.0096
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0057
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0048
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.0019
+    }
+  ],
+  "1.64": [
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.287
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.2484
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.125
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0939
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.082
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0514
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0409
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0238
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.012
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0109
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0089
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.008
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.0078
+    }
+  ],
+  "1.65": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.255
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.1921
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.1092
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0987
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0969
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.0726
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0718
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.0331
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0231
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.022
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0174
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0043
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0035
+    }
+  ],
+  "1.66": [
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.2029
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.1866
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.14
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.1334
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.116
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0699
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0468
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0284
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0275
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.0246
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0148
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.0074
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0019
+    }
+  ],
+  "1.67": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.289
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.2629
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.1735
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.1221
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0909
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0438
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.0079
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0063
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0036
+    }
+  ],
+  "1.68": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.4318
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.201
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0941
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0708
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0568
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0418
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0415
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.021
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.015
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0132
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.0069
+    },
+    {
+      "machine": "20\"X11H-3(B)",
+      "ratio": 0.0039
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.0022
+    }
+  ],
+  "1.69": [
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.213
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.1905
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.1553
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.1368
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.1198
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0956
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0301
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0226
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.0155
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.0143
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0065
+    }
+  ],
+  "1.7": [
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.3931
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.1179
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.115
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0881
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0757
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0667
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0555
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0478
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.0263
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0068
+    },
+    {
+      "machine": "20\"X14H (A)",
+      "ratio": 0.004
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.003
+    }
+  ],
+  "1.71": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.5355
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.1589
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.1001
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0669
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0567
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0561
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.022
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0037
+    }
+  ],
+  "1.72": [
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.3824
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.3299
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0889
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.0511
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0341
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0275
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0269
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0234
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0221
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0111
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.0026
+    }
+  ],
+  "1.73": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.3382
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.2641
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.1775
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0928
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0393
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0258
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0228
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.0184
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0082
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0061
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.0044
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.0024
+    }
+  ],
+  "1.74": [
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.2211
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.1674
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.1631
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.1216
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.1148
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0747
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.0724
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.0401
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0187
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0062
+    }
+  ],
+  "1.75": [
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.2771
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.2379
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.1331
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.1286
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0902
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0723
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0222
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0151
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0128
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.0108
+    }
+  ],
+  "1.76": [
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.3255
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.1477
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.1448
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.0951
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0928
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0811
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0567
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0203
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.0185
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.0131
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0044
+    }
+  ],
+  "1.77": [
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.3553
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.2335
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.1265
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.1117
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.0738
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0697
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0148
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0113
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0033
+    }
+  ],
+  "1.78": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.5679
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.1903
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.1202
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0801
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0283
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0058
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0038
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0036
+    }
+  ],
+  "1.79": [
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.4614
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.2596
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.1077
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.1008
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0583
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0112
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0009
+    }
+  ],
+  "1.8": [
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.3239
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.2969
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.1347
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0901
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0635
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0345
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0325
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0239
+    }
+  ],
+  "1.81": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.3171
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.2284
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.1327
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0817
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.081
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0787
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.042
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0323
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0035
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.0026
+    }
+  ],
+  "1.82": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.3366
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.2575
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.1708
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.1077
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0501
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0283
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0281
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.0174
+    },
+    {
+      "machine": "20\"X11H-1(A)",
+      "ratio": 0.0036
+    }
+  ],
+  "1.83": [
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.4739
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.2451
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.1427
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0478
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0417
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.0167
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0127
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0079
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.0065
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.005
+    }
+  ],
+  "1.84": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.4981
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.2089
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.1341
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0693
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0427
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0232
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0107
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0091
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0039
+    }
+  ],
+  "1.85": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.327
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.2258
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.1133
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0938
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.082
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.072
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0497
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0365
+    }
+  ],
+  "1.86": [
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.3579
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.1771
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.1277
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.1253
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0911
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0563
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.0312
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.0272
+    },
+    {
+      "machine": "16\"X11H-1(A)",
+      "ratio": 0.006
+    }
+  ],
+  "1.87": [
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.4925
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.2429
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.0955
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0637
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0486
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0347
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0173
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0047
+    }
+  ],
+  "1.88": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.4944
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.1705
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.1105
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.0652
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0618
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0418
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0272
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0236
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0049
+    }
+  ],
+  "1.89": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.3406
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.3379
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.1858
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0558
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.0316
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0294
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0101
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.005
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0023
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0014
+    }
+  ],
+  "1.9": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.4417
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.3747
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.0677
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0614
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0263
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0188
+    },
+    {
+      "machine": "18\"X12H (C)",
+      "ratio": 0.0042
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0034
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0018
+    }
+  ],
+  "1.91": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.4749
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.1433
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.1257
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0819
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0528
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0494
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0413
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.0307
+    }
+  ],
+  "1.92": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.3843
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.2301
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.1422
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0715
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0712
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.0579
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.0385
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0043
+    }
+  ],
+  "1.93": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.503
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.2316
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.0872
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.0637
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0268
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.026
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.024
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0212
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0163
+    }
+  ],
+  "1.94": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.5486
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.1609
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.1565
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0703
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.0583
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0054
+    }
+  ],
+  "1.95": [
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.3949
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.3873
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.1383
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0357
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0228
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0111
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0053
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.0047
+    }
+  ],
+  "1.96": [
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.6274
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.1926
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0935
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.036
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0359
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0074
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.004
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.003
+    },
+    {
+      "machine": "16\"X11H-2 (B)",
+      "ratio": 0.0003
+    }
+  ],
+  "1.97": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.4549
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.1848
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.1483
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.0949
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.061
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0175
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0167
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0153
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0066
+    }
+  ],
+  "1.98": [
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.4501
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.2785
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.1301
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0735
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0498
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0148
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0033
+    }
+  ],
+  "1.99": [
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.3585
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.3419
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.2029
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0776
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.0191
+    }
+  ],
+  "2.0": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.2985
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.2922
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.25
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.084
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0753
+    }
+  ],
+  "2.01": [
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.4112
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.2785
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.1296
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.1068
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0477
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0262
+    }
+  ],
+  "2.02": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.3553
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.3392
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.1311
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0809
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.0472
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.016
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0152
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0151
+    }
+  ],
+  "2.03": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.3221
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.2034
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.1261
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.1201
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.0933
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0921
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0269
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0159
+    }
+  ],
+  "2.04": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.3296
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.304
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.1289
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.122
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0501
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.0368
+    },
+    {
+      "machine": "20\"X11H-2 (A)",
+      "ratio": 0.0157
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0129
+    }
+  ],
+  "2.05": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.2926
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.2351
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.1621
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.1508
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0819
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0668
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0107
+    }
+  ],
+  "2.06": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.2815
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.2219
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.1617
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.1094
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.1026
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.0916
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0313
+    }
+  ],
+  "2.07": [
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.4672
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.2503
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.1443
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0567
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0483
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0284
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0048
+    }
+  ],
+  "2.08": [
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.4568
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.2295
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.2187
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0384
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.032
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0246
+    }
+  ],
+  "2.09": [
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.5126
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.2856
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.0842
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0572
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.03
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0283
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.002
+    }
+  ],
+  "2.1": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.2274
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.1916
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.1843
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.166
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.1412
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0894
+    }
+  ],
+  "2.11": [
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.4593
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.2638
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.0937
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0691
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0424
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0384
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0333
+    }
+  ],
+  "2.12": [
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.3836
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.3173
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.2367
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0308
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0187
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0128
+    }
+  ],
+  "2.13": [
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.4356
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.2341
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.1248
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.1066
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.053
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0411
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0048
+    }
+  ],
+  "2.14": [
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.4115
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.2811
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.1604
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.1211
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0152
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0108
+    }
+  ],
+  "2.15": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.2948
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.2188
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.1741
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.143
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.1215
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0444
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0034
+    }
+  ],
+  "2.16": [
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.3071
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.2435
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.1609
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.1605
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0807
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.0473
+    }
+  ],
+  "2.17": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.4217
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.2206
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.1663
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.1374
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0488
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0052
+    }
+  ],
+  "2.18": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.4837
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.1519
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.1483
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0717
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.0707
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0461
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0276
+    }
+  ],
+  "2.19": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.2707
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.2579
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.1974
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.1466
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.1274
+    }
+  ],
+  "2.2": [
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.3929
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.2457
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.2181
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0702
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0403
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0329
+    }
+  ],
+  "2.21": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.4188
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.2815
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.1691
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.076
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0547
+    }
+  ],
+  "2.22": [
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.4598
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.2658
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.1583
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0758
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0404
+    }
+  ],
+  "2.23": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.4286
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.3027
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.1517
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.1051
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0119
+    }
+  ],
+  "2.24": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.2362
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.2273
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.1724
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.1631
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.1227
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0783
+    }
+  ],
+  "2.25": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.2842
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.2493
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.1569
+    },
+    {
+      "machine": "22\"X10H (A)",
+      "ratio": 0.1558
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.1539
+    }
+  ],
+  "2.26": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.5373
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.3778
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0685
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0165
+    }
+  ],
+  "2.27": [
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.4438
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.3956
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.146
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0146
+    }
+  ],
+  "2.28": [
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.3012
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.2821
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.2087
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.1382
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0698
+    }
+  ],
+  "2.29": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.3537
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.2758
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.1995
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.1242
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0467
+    }
+  ],
+  "2.3": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.6368
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.2016
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0693
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0633
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.029
+    }
+  ],
+  "2.31": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.3624
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.3406
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.1684
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0975
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0311
+    }
+  ],
+  "2.32": [
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.3549
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.2731
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.2399
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0939
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0382
+    }
+  ],
+  "2.33": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.4974
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.2071
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.1705
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0954
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0296
+    }
+  ],
+  "2.34": [
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.5997
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.1651
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.1483
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0672
+    },
+    {
+      "machine": "20\"X11H-4 (B)",
+      "ratio": 0.0197
+    }
+  ],
+  "2.35": [
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.3984
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.2876
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.1725
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.1261
+    },
+    {
+      "machine": "22\"X13H (B)",
+      "ratio": 0.0154
+    }
+  ],
+  "2.36": [
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.4604
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.2873
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.155
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.054
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.0433
+    }
+  ],
+  "2.37": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.6577
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.2898
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.023
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0149
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0146
+    }
+  ],
+  "2.38": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.6991
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.1195
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.0976
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0615
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0223
+    }
+  ],
+  "2.39": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.7009
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.1824
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0771
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0202
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0194
+    }
+  ],
+  "2.4": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.8284
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.1215
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0257
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0158
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0085
+    }
+  ],
+  "2.41": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.5764
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.3894
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0342
+    }
+  ],
+  "2.42": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.6834
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.2333
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.0832
+    }
+  ],
+  "2.43": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.7063
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.1338
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.0823
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0776
+    }
+  ],
+  "2.44": [
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.4162
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.3016
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.2821
+    }
+  ],
+  "2.45": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.5146
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.3622
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.1232
+    }
+  ],
+  "2.46": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.4103
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.2688
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.1757
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.1452
+    }
+  ],
+  "2.47": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.8323
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.1243
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0434
+    }
+  ],
+  "2.48": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.4794
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.4649
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.0558
+    }
+  ],
+  "2.49": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.3617
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.331
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.2648
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0425
+    }
+  ],
+  "2.5": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.6897
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.1594
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.1508
+    }
+  ],
+  "2.51": [
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.4651
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.4583
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0766
+    }
+  ],
+  "2.52": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.8107
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.1893
+    }
+  ],
+  "2.53": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.6191
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.2872
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0937
+    }
+  ],
+  "2.54": [
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.5721
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.4279
+    }
+  ],
+  "2.55": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "2.56": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.8074
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.1926
+    }
+  ],
+  "2.57": [
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.4686
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.4046
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0805
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0463
+    }
+  ],
+  "2.58": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.6204
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.2088
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.1274
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0434
+    }
+  ],
+  "2.59": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.6065
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.3793
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0142
+    }
+  ],
+  "2.6": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.8381
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.0706
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0681
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0232
+    }
+  ],
+  "2.61": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.7324
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.1836
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.084
+    }
+  ],
+  "2.62": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "2.63": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.7976
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0632
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.0607
+    },
+    {
+      "machine": "22\"X12H-2 (C)",
+      "ratio": 0.0526
+    },
+    {
+      "machine": "22\"X12H-1 (A)",
+      "ratio": 0.0258
+    }
+  ],
+  "2.64": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.878
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.122
+    }
+  ],
+  "2.65": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.9025
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0975
+    }
+  ],
+  "2.66": [
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.8625
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.1375
+    }
+  ],
+  "2.67": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.505
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.495
+    }
+  ],
+  "2.68": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.8941
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.1059
+    }
+  ],
+  "2.69": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "2.7": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "2.71": [
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.6134
+    },
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.3866
+    }
+  ],
+  "2.72": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "2.73": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.9482
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0518
+    }
+  ],
+  "2.74": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.8568
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.1432
+    }
+  ],
+  "2.75": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.9375
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.0625
+    }
+  ],
+  "2.76": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.9481
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.0519
+    }
+  ],
+  "2.77": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "2.78": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.5893
+    },
+    {
+      "machine": "24\"X11H (B)",
+      "ratio": 0.4107
+    }
+  ],
+  "2.79": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "2.8": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "2.81": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "2.82": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "2.83": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "2.84": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "2.85": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 0.966
+    },
+    {
+      "machine": "24\"X11H (A)",
+      "ratio": 0.034
+    }
+  ],
+  "2.86": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "2.87": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "2.88": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "2.89": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "2.9": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "2.91": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "2.92": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "2.94": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "2.95": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "2.96": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "2.97": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "2.98": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "2.99": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.0": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.01": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.04": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.05": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.06": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.07": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.08": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.09": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.1": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.12": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.13": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.14": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.17": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.18": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.19": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.2": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.23": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.25": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.26": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.27": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.3": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.31": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.32": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.33": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.35": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.39": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.4": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.45": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.46": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.47": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.57": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.64": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.69": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.7": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.77": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.78": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.84": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.91": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "3.94": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "4.15": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ],
+  "4.18": [
+    {
+      "machine": "30\"X10H (A)",
+      "ratio": 1.0
+    }
+  ]
+}
