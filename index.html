@@ -535,7 +535,7 @@ function lookupMidTs(coat, grade, midDia) {
     const spec = AS.midTsSpec && AS.midTsSpec[coat];
     if (!spec) return null;
     const g = parseInt(String(grade).match(/(\d+)/)?.[1] || '0');
-    const name = { 67:'67', 72:'72A', 77:'77B', 82:'82A', 87:'87A' }[g];
+    const name = { 62:'62A', 67:'67A', 72:'72A', 77:'77B', 82:'82A', 87:'87A' }[g];
     const tbl = name && spec[name];
     if (!tbl) return null;
     let best = null, bestD = Infinity;
@@ -601,12 +601,23 @@ function findMiddleWire(wireDia, grade, tsEff, isGalvanized = false) {
     });
 
     // 완선경 TS = 중간선 TS × √(중간선경/소선경) 이 목표 TS 이상인 후보만 (기준표 없거나 전멸 시 무시)
-    const nearestAll = wdPool.slice(0, 50);
-    const nearestTs = nearestAll.filter(e => {
+    const poolTs = wdPool.filter(e => {
         const midTs = lookupMidTs(coat, e.grade, parseFloat(e.middle));
         return midTs == null || midTs * Math.sqrt(parseFloat(e.middle) / wireDia) >= tsKgf;
     });
-    const nearest = nearestTs.length > 0 ? nearestTs : nearestAll;
+    // 기준표로 예측 가능한 후보 중 목표 TS에 도달하는 게 하나도 없으면, 감면율 90% 상한을 풀고 예측 TS 최고 후보 선택
+    const known = wdPool
+        .map(e => {
+            const m = parseFloat(e.middle);
+            const t = lookupMidTs(coat, e.grade, m);
+            return { e, m, pt: t == null ? null : t * Math.sqrt(m / wireDia) };
+        })
+        .filter(x => x.pt != null);
+    if (known.length > 0 && !known.some(x => x.pt >= tsKgf)) {
+        const top = known.reduce((a, b) => (b.pt > a.pt ? b : a));
+        return { middle: top.m.toFixed(1), grade: top.e.grade };
+    }
+    const nearest = (poolTs.length > 0 ? poolTs : wdPool).slice(0, 50);
     const weights = {}, gradeCnt = {};
     for (const e of nearest) {
         const eMid = parseFloat(e.middle);
