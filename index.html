@@ -661,7 +661,25 @@ function findMiddleWire(wireDia, grade, tsEff, isGalvanized = false) {
     }
 
     const [bestMid] = Object.entries(pool).sort((a, b) => b[1] - a[1])[0];
-    return { middle: bestMid, grade: gradeOf[bestMid] || grade };
+    let outMid = bestMid, outGrade = gradeOf[bestMid] || grade;
+
+    // 중간선 8mm 이상이면 강종 1단계 up + 선경 1단계 down (예: 82/8.0 → 87/7.5)
+    if (parseFloat(outMid) >= 8) {
+        const gradeSteps = [72, 77, 82, 87];
+        const gi = gradeSteps.indexOf(gradeNum(outGrade));
+        const mids = [...new Set(AS.tsGradeData.map(e => parseFloat(e.middle)).filter(m => m >= 1 && m <= 20))].sort((a, b) => a - b);
+        const mi = mids.indexOf(parseFloat(outMid));
+        if (gi >= 0 && gi < gradeSteps.length - 1 && mi > 0) {
+            const newGrade = String(gradeSteps[gi + 1]);
+            const newMid = mids[mi - 1];
+            const newTs = lookupMidTs(coat, newGrade, newMid);
+            if (newTs == null || newTs * Math.sqrt(newMid / wireDia) >= tsKgf) {
+                outGrade = newGrade;
+                outMid = newMid.toFixed(1);
+            }
+        }
+    }
+    return { middle: outMid, grade: outGrade };
 }
 
 /* ================================================================
