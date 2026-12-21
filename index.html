@@ -576,7 +576,10 @@ function findMiddleWire(wireDia, grade, tsEff, isGalvanized = false) {
     // TS별 강종 필터: 195이하→72고정, 200~215→82이하 데이터기반(77포함), 220+→87고정
     let gradeFiltered;
     if (tsKgf <= 197) {
-        gradeFiltered = coatFilteredFull.filter(e => gradeNum(e.grade) === 72);
+        // G는 72 제외 데이터라 72 고정이면 후보가 비어 87까지 폴백됨 → G는 82 이하로 제한
+        gradeFiltered = coat === 'G'
+            ? coatFilteredFull.filter(e => gradeNum(e.grade) <= 82)
+            : coatFilteredFull.filter(e => gradeNum(e.grade) === 72);
     } else if (tsKgf > 215) {
         gradeFiltered = coatFilteredFull.filter(e => gradeNum(e.grade) === 87);
     } else {
