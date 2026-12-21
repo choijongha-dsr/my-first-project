@@ -1529,6 +1529,7 @@ function renderResults(products, agg, failedItems=[]) {
                 <td>${fmt(w.totA,3)}</td>
                 <td><strong>${fmt(w.wkg)}</strong></td>
                 <td>${midStr}</td>
+                <td>${w.midWire ? ((1 - (w.wireDia / parseFloat(w.midWire)) ** 2) * 100).toFixed(1) + '%' : '-'}</td>
             </tr>`;
         }).join('');
 
@@ -1559,14 +1560,14 @@ function renderResults(products, agg, failedItems=[]) {
                 <table class="dt">
                     <thead><tr>
                         <th>소선</th><th>소선경(mm)</th><th>ST수</th><th>소선수/ST</th>
-                        <th>총 본수</th><th>총 단면적(mm²)</th><th>무게(kg)</th><th>중간선 규격</th>
+                        <th>총 본수</th><th>총 단면적(mm²)</th><th>무게(kg)</th><th>중간선 규격</th><th>감면율</th>
                     </tr></thead>
                     <tbody>
                         ${wireRows}
                         <tr class="tr-total">
                             <td colspan="5">소계</td>
                             <td>${fmt(prd.totalArea,3)}</td>
-                            <td colspan="2"><strong>${fmt(prd.totalWkg)}</strong> kg</td>
+                            <td colspan="3"><strong>${fmt(prd.totalWkg)}</strong> kg</td>
                         </tr>
                     </tbody>
                 </table></div>
