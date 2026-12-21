@@ -413,6 +413,7 @@ const AS = {
     drRatioMap: {},       // 구조 → dr_ratio
     diaGradeToMiddle: {}, // "Φdia|grade" → middle_dia_string
     tsGradeData: [],      // [{wireDia, ts, grade, middle}]
+    midTsSpec: null,      // middle_ts_spec.json: {U|G: {강종: {중간선경: TS}}}
     inventoryData: {},    // 중간선 재고 (엑셀에서 로드): "G|72|5.5" -> kg
     loaded: { design:false, wire:false, ts:false, inv:false },
     lastResult: null
@@ -530,6 +531,21 @@ function getTsGrade(ts) {
 /* ================================================================
    MIDDLE WIRE LOOKUP
 ================================================================ */
+function lookupMidTs(coat, grade, midDia) {
+    const spec = AS.midTsSpec && AS.midTsSpec[coat];
+    if (!spec) return null;
+    const g = parseInt(String(grade).match(/(\d+)/)?.[1] || '0');
+    const name = { 67:'67', 72:'72A', 77:'77B', 82:'82A', 87:'87A' }[g];
+    const tbl = name && spec[name];
+    if (!tbl) return null;
+    let best = null, bestD = Infinity;
+    for (const [d, ts] of Object.entries(tbl)) {
+        const dd = Math.abs(parseFloat(d) - midDia);
+        if (dd < bestD) { bestD = dd; best = ts; }
+    }
+    return bestD <= 0.5 ? best : null;
+}
+
 function findMiddleWire(wireDia, grade, tsEff, isGalvanized = false) {
     if (!AS.tsGradeData || AS.tsGradeData.length === 0) return null;
 
@@ -581,8 +597,13 @@ function findMiddleWire(wireDia, grade, tsEff, isGalvanized = false) {
         return Math.abs(aTs - targetTs) - Math.abs(bTs - targetTs);
     });
 
-    // 상위 후보에서 감면율 기준 이상인 것만 투표, 없으면 기준 무시
-    const nearest = wdPool.slice(0, 50);
+    // 완선경 TS = 중간선 TS × √(중간선경/소선경) 이 목표 TS 이상인 후보만 (기준표 없거나 전멸 시 무시)
+    const nearestAll = wdPool.slice(0, 50);
+    const nearestTs = nearestAll.filter(e => {
+        const midTs = lookupMidTs(coat, e.grade, parseFloat(e.middle));
+        return midTs == null || midTs * Math.sqrt(parseFloat(e.middle) / wireDia) >= tsKgf;
+    });
+    const nearest = nearestTs.length > 0 ? nearestTs : nearestAll;
     const weights = {}, gradeCnt = {};
     for (const e of nearest) {
         const eMid = parseFloat(e.middle);
@@ -1775,6 +1796,10 @@ async function idbSet(key, value) {
 ================================================================ */
 async function autoLoadFiles() {
     let fetchLoaded = 0;
+    try {
+        const r = await fetch('middle_ts_spec.json?t=' + Date.now());
+        if (r.ok) AS.midTsSpec = await r.json();
+    } catch (e) { console.warn('middle_ts_spec 로드 실패:', e); }
     const files = [
         { name: 'design_to_struct.json', handler: 'loadD2sByObj', cacheKey: 'dsr_d2s', type: 'ls' },
         { name: 'wire_design.json',      handler: 'loadWdByObj',  cacheKey: 'dsr_wd',  type: 'ls' },
