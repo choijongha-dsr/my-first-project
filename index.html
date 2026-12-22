@@ -546,7 +546,7 @@ function lookupMidTs(coat, grade, midDia) {
     return bestD <= 0.5 ? best : null;
 }
 
-function findMiddleWire(wireDia, grade, tsEff, isGalvanized = false) {
+function findMiddleWire(wireDia, grade, tsEff, isGalvanized = false, allGrades = false) {
     if (!AS.tsGradeData || AS.tsGradeData.length === 0) return null;
 
     const coat = isGalvanized ? 'G' : 'U';
@@ -575,7 +575,9 @@ function findMiddleWire(wireDia, grade, tsEff, isGalvanized = false) {
 
     // TS별 강종 필터: 195이하→72고정, 200~215→82이하 데이터기반(77포함), 220+→87고정
     let gradeFiltered;
-    if (tsKgf <= 197) {
+    if (allGrades) {
+        gradeFiltered = coatFilteredFull;
+    } else if (tsKgf <= 197) {
         // G는 72 제외 데이터라 72 고정이면 후보가 비어 87까지 폴백됨 → G는 82 이하로 제한
         gradeFiltered = coat === 'G'
             ? coatFilteredFull.filter(e => gradeNum(e.grade) <= 82)
@@ -614,6 +616,14 @@ function findMiddleWire(wireDia, grade, tsEff, isGalvanized = false) {
         })
         .filter(x => x.pt != null);
     if (known.length > 0 && !known.some(x => x.pt >= tsKgf)) {
+        // 강종 제한 안에서 도달 불가 → 전 강종(87 포함)으로 재탐색, 도달 가능하면 그 결과 사용
+        if (!allGrades) {
+            const r = findMiddleWire(wireDia, grade, tsEff, isGalvanized, true);
+            if (r) {
+                const pt = lookupMidTs(coat, r.grade, parseFloat(r.middle));
+                if (pt != null && pt * Math.sqrt(parseFloat(r.middle) / wireDia) >= tsKgf) return r;
+            }
+        }
         const top = known.reduce((a, b) => (b.pt > a.pt ? b : a));
         return { middle: top.m.toFixed(1), grade: top.e.grade };
     }
