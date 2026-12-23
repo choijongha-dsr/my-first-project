@@ -1818,17 +1818,17 @@
     "d2": {
       "coeff": 0.069009,
       "st_count": 6,
-      "wire_count": 6
+      "wire_count": 7
     },
     "d3": {
       "coeff": 0.027281,
       "st_count": 6,
-      "wire_count": 6
+      "wire_count": 7
     },
     "d4": {
       "coeff": 0.057978,
       "st_count": 6,
-      "wire_count": 6
+      "wire_count": 14
     },
     "d6": {
       "coeff": 0.047478,
@@ -5264,12 +5264,12 @@
     "d7": {
       "coeff": 0.026377,
       "st_count": 1,
-      "wire_count": 8
+      "wire_count": 9
     },
     "d8": {
       "coeff": 0.044638,
       "st_count": 1,
-      "wire_count": 8
+      "wire_count": 9
     },
     "d11": {
       "coeff": 0.047424,
@@ -5279,12 +5279,12 @@
     "d12": {
       "coeff": 0.023484,
       "st_count": 6,
-      "wire_count": 8
+      "wire_count": 9
     },
     "d13": {
       "coeff": 0.039946,
       "st_count": 6,
-      "wire_count": 8
+      "wire_count": 9
     },
     "__iwrc__": [
       "d6",
@@ -5321,22 +5321,22 @@
     "d2": {
       "coeff": 0.046314,
       "st_count": 6,
-      "wire_count": 6
+      "wire_count": 7
     },
     "d3": {
       "coeff": 0.044772,
       "st_count": 6,
-      "wire_count": 6
+      "wire_count": 7
     },
     "d4": {
       "coeff": 0.034302,
       "st_count": 6,
-      "wire_count": 6
+      "wire_count": 7
     },
     "d5": {
       "coeff": 0.054686,
       "st_count": 6,
-      "wire_count": 12
+      "wire_count": 14
     }
   },
   "6xWS(36)+SPC": {
