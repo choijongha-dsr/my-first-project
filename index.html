@@ -1575,7 +1575,7 @@ function renderResults(products, agg, failedItems=[]) {
                 <div style="font-size:.75rem;color:var(--t2);margin-bottom:.6rem;">
                     DR비율: ${prd.drRatio} &nbsp;|&nbsp; 코아: ${prd.coreType}
                     &nbsp;|&nbsp; 총 단면적: ${fmt(prd.totalArea,3)} mm²
-                    &nbsp;|&nbsp; 무게/m: ${fmt(prd.totalArea * 1000 * (parseFloat(document.getElementById('density').value)||7.85) * 1e-6, 4)} kg/m
+                    &nbsp;|&nbsp; 무게/m: ${fmt(prd.totalArea * 1000 * (parseFloat(document.getElementById('density').value)||7.85) * 1e-6 * 1.1, 4)} kg/m
                 </div>
                 <div class="tbl-wrap">
                 <table class="dt">
@@ -1728,6 +1728,7 @@ function doExport() {
     XLSX.utils.book_append_sheet(wb, wsSum, '제품요약');
 
     // Wire detail sheet
+    const dens = parseFloat(document.getElementById('density').value) || 7.85;
     const detHdr = ['작업번호','설계명','구조','DIA(mm)','강도(TS)','소선(d)','소선경(mm)','ST수','소선수/ST','총 본수','총단면적(mm²)','무게(kg)','길이(m)','중간선','감면율(%)'];
     const detRows = [detHdr];
     for (const p of products) {
@@ -1738,8 +1739,8 @@ function doExport() {
             const reduction = (!isNaN(midNum) && midNum > 0)
                 ? parseFloat(((1 - Math.pow(w.wireDia / midNum, 2)) * 100).toFixed(2))
                 : '-';
-            // 길이(m) = 무게(kg) / (밀도 × 단면적) = wkg / (7850 × π/4 × (wireDia/1000)²)
-            const wireLen = parseFloat((w.wkg / (7850 * Math.PI / 4 * Math.pow(w.wireDia / 1000, 2) * w.cnt)).toFixed(1));
+            // 길이(m) = 로프 길이. 설계시트 A열: 무게 = 소선경² × 0.00616539 × ST수 × 소선수 × 1.1 × 길이
+            const wireLen = parseFloat((p.totalWkg / (p.totalArea * dens / 1000 * 1.1)).toFixed(1));
             const isFirst = i === 0;
             detRows.push([
                 p.jobNo,

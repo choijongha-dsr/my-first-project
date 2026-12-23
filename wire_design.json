@@ -12,62 +12,62 @@
     },
     "d6": {
       "coeff": 0.043813,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.040631,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 6
     },
     "d11": {
       "coeff": 0.047751,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.02385,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 9
     },
     "d13": {
       "coeff": 0.041602,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 9
     },
     "d16": {
       "coeff": 0.045537,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 1
     },
     "d17": {
       "coeff": 0.04223,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 6
     },
     "d21": {
       "coeff": 0.038261,
-      "st_count": 1,
+      "st_count": 9,
       "wire_count": 1
     },
     "d22": {
       "coeff": 0.036466,
-      "st_count": 1,
+      "st_count": 9,
       "wire_count": 6
     },
     "d23": {
       "coeff": 0.038459,
-      "st_count": 1,
+      "st_count": 9,
       "wire_count": 6
     },
     "d24": {
       "coeff": 0.029825,
-      "st_count": 1,
+      "st_count": 9,
       "wire_count": 6
     },
     "d25": {
       "coeff": 0.048777,
-      "st_count": 1,
+      "st_count": 9,
       "wire_count": 12
     }
   },
@@ -84,62 +84,62 @@
     },
     "d6": {
       "coeff": 0.043813,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.040631,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 6
     },
     "d11": {
       "coeff": 0.047751,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.02385,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 9
     },
     "d13": {
       "coeff": 0.041602,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 9
     },
     "d16": {
       "coeff": 0.045537,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 1
     },
     "d17": {
       "coeff": 0.04223,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 6
     },
     "d21": {
       "coeff": 0.025218,
-      "st_count": 1,
+      "st_count": 9,
       "wire_count": 1
     },
     "d22": {
       "coeff": 0.034106,
-      "st_count": 1,
+      "st_count": 9,
       "wire_count": 5
     },
     "d23": {
       "coeff": 0.040404,
-      "st_count": 1,
+      "st_count": 9,
       "wire_count": 5
     },
     "d24": {
       "coeff": 0.031833,
-      "st_count": 1,
+      "st_count": 9,
       "wire_count": 5
     },
     "d25": {
       "coeff": 0.056341,
-      "st_count": 1,
+      "st_count": 9,
       "wire_count": 10
     }
   },
@@ -156,47 +156,47 @@
     },
     "d6": {
       "coeff": 0.043813,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.040631,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 6
     },
     "d11": {
       "coeff": 0.059508,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.055187,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 6
     },
     "d16": {
       "coeff": 0.045535,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 1
     },
     "d17": {
       "coeff": 0.042229,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 6
     },
     "d21": {
       "coeff": 0.071946,
-      "st_count": 1,
+      "st_count": 9,
       "wire_count": 1
     },
     "d22": {
       "coeff": 0.035889,
-      "st_count": 1,
+      "st_count": 9,
       "wire_count": 9
     },
     "d23": {
       "coeff": 0.062426,
-      "st_count": 1,
+      "st_count": 9,
       "wire_count": 9
     }
   },
@@ -213,42 +213,42 @@
     },
     "d6": {
       "coeff": 0.05886,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.054555,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d11": {
       "coeff": 0.059957,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.055572,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d16": {
       "coeff": 0.044434,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d17": {
       "coeff": 0.041185,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d21": {
       "coeff": 0.057422,
-      "st_count": 1,
+      "st_count": 16,
       "wire_count": 1
     },
     "d22": {
       "coeff": 0.052131,
-      "st_count": 1,
+      "st_count": 16,
       "wire_count": 6
     }
   },
@@ -265,42 +265,42 @@
     },
     "d6": {
       "coeff": 0.058584,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.054431,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d11": {
       "coeff": 0.05967,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.05544,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d16": {
       "coeff": 0.044227,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d17": {
       "coeff": 0.041092,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d21": {
       "coeff": 0.057679,
-      "st_count": 1,
+      "st_count": 16,
       "wire_count": 1
     },
     "d22": {
       "coeff": 0.052622,
-      "st_count": 1,
+      "st_count": 16,
       "wire_count": 6
     }
   },
@@ -317,42 +317,42 @@
     },
     "d6": {
       "coeff": 0.060284,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.05601,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d11": {
       "coeff": 0.061401,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.057048,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d16": {
       "coeff": 0.045511,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d17": {
       "coeff": 0.042284,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d21": {
       "coeff": 0.057679,
-      "st_count": 1,
+      "st_count": 16,
       "wire_count": 1
     },
     "d22": {
       "coeff": 0.052622,
-      "st_count": 1,
+      "st_count": 16,
       "wire_count": 6
     }
   },
@@ -369,42 +369,42 @@
     },
     "d6": {
       "coeff": 0.061009,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.056684,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d11": {
       "coeff": 0.06214,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.057735,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d16": {
       "coeff": 0.046058,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d17": {
       "coeff": 0.042793,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d21": {
       "coeff": 0.052156,
-      "st_count": 1,
+      "st_count": 18,
       "wire_count": 1
     },
     "d22": {
       "coeff": 0.047453,
-      "st_count": 1,
+      "st_count": 18,
       "wire_count": 6
     }
   },
@@ -421,42 +421,42 @@
     },
     "d6": {
       "coeff": 0.06275,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.058302,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d11": {
       "coeff": 0.063913,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.059382,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d16": {
       "coeff": 0.047372,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d17": {
       "coeff": 0.044014,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d21": {
       "coeff": 0.052156,
-      "st_count": 1,
+      "st_count": 18,
       "wire_count": 1
     },
     "d22": {
       "coeff": 0.047453,
-      "st_count": 1,
+      "st_count": 18,
       "wire_count": 6
     }
   },
@@ -473,47 +473,47 @@
     },
     "d6": {
       "coeff": 0.030387,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.04101,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 5
     },
     "d8": {
       "coeff": 0.048309,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 5
     },
     "d9": {
       "coeff": 0.037983,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 5
     },
     "d10": {
       "coeff": 0.067273,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 10
     },
     "d11": {
       "coeff": 0.044556,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.040535,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 6
     },
     "d16": {
       "coeff": 0.04577,
-      "st_count": 1,
+      "st_count": 16,
       "wire_count": 1
     },
     "d17": {
       "coeff": 0.059234,
-      "st_count": 1,
+      "st_count": 16,
       "wire_count": 5
     }
   },
@@ -530,47 +530,47 @@
     },
     "d6": {
       "coeff": 0.061604,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.044852,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 7
     },
     "d8": {
       "coeff": 0.043214,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 7
     },
     "d9": {
       "coeff": 0.033048,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 7
     },
     "d10": {
       "coeff": 0.051213,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 14
     },
     "d11": {
       "coeff": 0.044556,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.040535,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 6
     },
     "d16": {
       "coeff": 0.058262,
-      "st_count": 1,
+      "st_count": 16,
       "wire_count": 1
     },
     "d17": {
       "coeff": 0.053004,
-      "st_count": 1,
+      "st_count": 16,
       "wire_count": 6
     }
   },
@@ -602,47 +602,47 @@
     },
     "d6": {
       "coeff": 0.021716,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.029615,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 5
     },
     "d8": {
       "coeff": 0.035002,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 5
     },
     "d9": {
       "coeff": 0.027567,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 5
     },
     "d10": {
       "coeff": 0.050443,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 10
     },
     "d11": {
       "coeff": 0.027495,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.024994,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d16": {
       "coeff": 0.060431,
-      "st_count": 1,
+      "st_count": 15,
       "wire_count": 1
     },
     "d17": {
       "coeff": 0.0553,
-      "st_count": 1,
+      "st_count": 15,
       "wire_count": 6
     }
   },
@@ -674,47 +674,47 @@
     },
     "d6": {
       "coeff": 0.023147,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.031265,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 5
     },
     "d8": {
       "coeff": 0.036915,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 5
     },
     "d9": {
       "coeff": 0.029056,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 5
     },
     "d10": {
       "coeff": 0.051053,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 10
     },
     "d11": {
       "coeff": 0.028805,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.026184,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d16": {
       "coeff": 0.060431,
-      "st_count": 1,
+      "st_count": 15,
       "wire_count": 1
     },
     "d17": {
       "coeff": 0.0553,
-      "st_count": 1,
+      "st_count": 15,
       "wire_count": 6
     }
   },
@@ -746,47 +746,47 @@
     },
     "d6": {
       "coeff": 0.033935,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.032544,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d8": {
       "coeff": 0.034217,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d9": {
       "coeff": 0.026523,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d10": {
       "coeff": 0.044734,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 12
     },
     "d11": {
       "coeff": 0.028162,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.0256,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d16": {
       "coeff": 0.057176,
-      "st_count": 1,
+      "st_count": 16,
       "wire_count": 1
     },
     "d17": {
       "coeff": 0.052321,
-      "st_count": 1,
+      "st_count": 16,
       "wire_count": 6
     }
   },
@@ -818,47 +818,47 @@
     },
     "d6": {
       "coeff": 0.035989,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.034237,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d8": {
       "coeff": 0.035974,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d9": {
       "coeff": 0.027868,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d10": {
       "coeff": 0.045269,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 12
     },
     "d11": {
       "coeff": 0.029524,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.026838,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d16": {
       "coeff": 0.057176,
-      "st_count": 1,
+      "st_count": 16,
       "wire_count": 1
     },
     "d17": {
       "coeff": 0.052321,
-      "st_count": 1,
+      "st_count": 16,
       "wire_count": 6
     }
   },
@@ -875,22 +875,22 @@
     },
     "d6": {
       "coeff": 0.07637,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.070785,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d11": {
       "coeff": 0.072215,
-      "st_count": 1,
+      "st_count": 12,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.066934,
-      "st_count": 1,
+      "st_count": 12,
       "wire_count": 6
     }
   },
@@ -907,42 +907,42 @@
     },
     "d6": {
       "coeff": 0.053494,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.049577,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 6
     },
     "d11": {
       "coeff": 0.070036,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.064908,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 6
     },
     "d16": {
       "coeff": 0.053146,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 1
     },
     "d17": {
       "coeff": 0.049254,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 6
     },
     "d21": {
       "coeff": 0.073202,
-      "st_count": 1,
+      "st_count": 12,
       "wire_count": 1
     },
     "d22": {
       "coeff": 0.066456,
-      "st_count": 1,
+      "st_count": 12,
       "wire_count": 6
     }
   },
@@ -974,42 +974,42 @@
     },
     "d6": {
       "coeff": 0.043098,
-      "st_count": 1,
+      "st_count": 8,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.02148,
-      "st_count": 1,
+      "st_count": 8,
       "wire_count": 9
     },
     "d8": {
       "coeff": 0.037279,
-      "st_count": 1,
+      "st_count": 8,
       "wire_count": 9
     },
     "d11": {
       "coeff": 0.027463,
-      "st_count": 1,
+      "st_count": 8,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.037131,
-      "st_count": 1,
+      "st_count": 8,
       "wire_count": 5
     },
     "d13": {
       "coeff": 0.043965,
-      "st_count": 1,
+      "st_count": 8,
       "wire_count": 5
     },
     "d14": {
       "coeff": 0.034619,
-      "st_count": 1,
+      "st_count": 8,
       "wire_count": 5
     },
     "d15": {
       "coeff": 0.062029,
-      "st_count": 1,
+      "st_count": 8,
       "wire_count": 10
     }
   },
@@ -1031,27 +1031,27 @@
     },
     "d6": {
       "coeff": 0.054799,
-      "st_count": 1,
+      "st_count": 8,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.050293,
-      "st_count": 1,
+      "st_count": 8,
       "wire_count": 6
     },
     "d11": {
       "coeff": 0.078873,
-      "st_count": 1,
+      "st_count": 8,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.03931,
-      "st_count": 1,
+      "st_count": 8,
       "wire_count": 9
     },
     "d13": {
       "coeff": 0.068223,
-      "st_count": 1,
+      "st_count": 8,
       "wire_count": 9
     }
   },
@@ -1068,52 +1068,52 @@
     },
     "d6": {
       "coeff": 0.063144,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.031471,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 9
     },
     "d8": {
       "coeff": 0.054618,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 9
     },
     "d11": {
       "coeff": 0.038939,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.035632,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 6
     },
     "d16": {
       "coeff": 0.026807,
-      "st_count": 1,
+      "st_count": 8,
       "wire_count": 1
     },
     "d17": {
       "coeff": 0.036589,
-      "st_count": 1,
+      "st_count": 8,
       "wire_count": 5
     },
     "d18": {
       "coeff": 0.043347,
-      "st_count": 1,
+      "st_count": 8,
       "wire_count": 5
     },
     "d19": {
       "coeff": 0.034169,
-      "st_count": 1,
+      "st_count": 8,
       "wire_count": 5
     },
     "d20": {
       "coeff": 0.062868,
-      "st_count": 1,
+      "st_count": 8,
       "wire_count": 10
     }
   },
@@ -1130,42 +1130,42 @@
     },
     "d6": {
       "coeff": 0.063144,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.031471,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 9
     },
     "d8": {
       "coeff": 0.054618,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 9
     },
     "d11": {
       "coeff": 0.038939,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.035632,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 6
     },
     "d16": {
       "coeff": 0.078704,
-      "st_count": 1,
+      "st_count": 8,
       "wire_count": 1
     },
     "d17": {
       "coeff": 0.039226,
-      "st_count": 1,
+      "st_count": 8,
       "wire_count": 9
     },
     "d18": {
       "coeff": 0.068077,
-      "st_count": 1,
+      "st_count": 8,
       "wire_count": 9
     }
   },
@@ -1187,32 +1187,32 @@
     },
     "d6": {
       "coeff": 0.06062,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.02995,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 9
     },
     "d8": {
       "coeff": 0.051425,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 9
     },
     "d11": {
       "coeff": 0.058388,
-      "st_count": 1,
+      "st_count": 12,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.028847,
-      "st_count": 1,
+      "st_count": 12,
       "wire_count": 9
     },
     "d13": {
       "coeff": 0.049532,
-      "st_count": 1,
+      "st_count": 12,
       "wire_count": 9
     }
   },
@@ -1885,22 +1885,22 @@
     },
     "d6": {
       "coeff": 0.05423,
-      "st_count": 8,
+      "st_count": 1,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.050865,
-      "st_count": 8,
+      "st_count": 1,
       "wire_count": 6
     },
     "d8": {
       "coeff": 0.052661,
-      "st_count": 8,
+      "st_count": 1,
       "wire_count": 6
     },
     "d9": {
       "coeff": 0.039109,
-      "st_count": 8,
+      "st_count": 1,
       "wire_count": 6
     },
     "d11": {
@@ -2282,42 +2282,42 @@
     },
     "d6": {
       "coeff": 0.058283,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.054298,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d11": {
       "coeff": 0.05937,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.05531,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d16": {
       "coeff": 0.044,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d17": {
       "coeff": 0.040991,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d21": {
       "coeff": 0.047904,
-      "st_count": 1,
+      "st_count": 18,
       "wire_count": 1
     },
     "d22": {
       "coeff": 0.04384,
-      "st_count": 1,
+      "st_count": 18,
       "wire_count": 6
     }
   },
@@ -2334,42 +2334,42 @@
     },
     "d6": {
       "coeff": 0.055452,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.05166,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d11": {
       "coeff": 0.056578,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.052709,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d16": {
       "coeff": 0.042049,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d17": {
       "coeff": 0.039173,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d21": {
       "coeff": 0.053621,
-      "st_count": 1,
+      "st_count": 16,
       "wire_count": 1
     },
     "d22": {
       "coeff": 0.049068,
-      "st_count": 1,
+      "st_count": 16,
       "wire_count": 6
     }
   },
@@ -2386,42 +2386,42 @@
     },
     "d6": {
       "coeff": 0.050619,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.047162,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 6
     },
     "d11": {
       "coeff": 0.066272,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.061746,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 6
     },
     "d16": {
       "coeff": 0.050289,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 1
     },
     "d17": {
       "coeff": 0.046855,
-      "st_count": 1,
+      "st_count": 4,
       "wire_count": 6
     },
     "d21": {
       "coeff": 0.067538,
-      "st_count": 1,
+      "st_count": 12,
       "wire_count": 1
     },
     "d22": {
       "coeff": 0.061802,
-      "st_count": 1,
+      "st_count": 12,
       "wire_count": 6
     }
   },
@@ -2438,22 +2438,22 @@
     },
     "d6": {
       "coeff": 0.07148,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.066592,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d11": {
       "coeff": 0.067415,
-      "st_count": 1,
+      "st_count": 12,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.062805,
-      "st_count": 1,
+      "st_count": 12,
       "wire_count": 6
     }
   },
@@ -3682,47 +3682,47 @@
   "POWERACT 9S": {
     "d2": {
       "coeff": 0.057207,
-      "st_count": 1,
+      "st_count": 3,
       "wire_count": 8
     },
     "d3": {
       "coeff": 0.051717,
-      "st_count": 1,
+      "st_count": 3,
       "wire_count": 8
     },
     "d4": {
       "coeff": 0.039235,
-      "st_count": 1,
+      "st_count": 3,
       "wire_count": 8
     },
     "d5": {
       "coeff": 0.059696,
-      "st_count": 1,
+      "st_count": 3,
       "wire_count": 16
     },
     "d7": {
       "coeff": 0.064702,
-      "st_count": 1,
+      "st_count": 3,
       "wire_count": 5
     },
     "d8": {
       "coeff": 0.026851,
-      "st_count": 1,
+      "st_count": 3,
       "wire_count": 5
     },
     "d9": {
       "coeff": 0.059512,
-      "st_count": 1,
+      "st_count": 3,
       "wire_count": 14
     },
     "d11": {
       "coeff": 0.079054,
-      "st_count": 1,
+      "st_count": 3,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.07186,
-      "st_count": 1,
+      "st_count": 3,
       "wire_count": 6
     }
   },
@@ -3805,47 +3805,47 @@
   "POW 8xWS(31)+SIWRC(8PLUS)": {
     "d1": {
       "coeff": 0.034924,
-      "st_count": 8,
+      "st_count": 1,
       "wire_count": 1
     },
     "d2": {
       "coeff": 0.031772,
-      "st_count": 8,
+      "st_count": 1,
       "wire_count": 6
     },
     "d6": {
       "coeff": 0.020466,
-      "st_count": 8,
+      "st_count": 4,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.027653,
-      "st_count": 8,
+      "st_count": 4,
       "wire_count": 5
     },
     "d8": {
       "coeff": 0.032672,
-      "st_count": 8,
+      "st_count": 4,
       "wire_count": 5
     },
     "d9": {
       "coeff": 0.02571,
-      "st_count": 8,
+      "st_count": 4,
       "wire_count": 5
     },
     "d10": {
       "coeff": 0.045837,
-      "st_count": 8,
+      "st_count": 4,
       "wire_count": 10
     },
     "d11": {
       "coeff": 0.030359,
-      "st_count": 8,
+      "st_count": 4,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.02762,
-      "st_count": 8,
+      "st_count": 4,
       "wire_count": 6
     },
     "d16": {
@@ -3892,52 +3892,52 @@
     },
     "d6": {
       "coeff": 0.047446,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.023767,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 9
     },
     "d8": {
       "coeff": 0.041755,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 9
     },
     "d11": {
       "coeff": 0.048329,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.024209,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 9
     },
     "d13": {
       "coeff": 0.042532,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 9
     },
     "d16": {
       "coeff": 0.045614,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d17": {
       "coeff": 0.04238,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d21": {
       "coeff": 0.052156,
-      "st_count": 1,
+      "st_count": 18,
       "wire_count": 1
     },
     "d22": {
       "coeff": 0.047453,
-      "st_count": 1,
+      "st_count": 18,
       "wire_count": 6
     }
   },
@@ -4012,62 +4012,62 @@
     },
     "d6": {
       "coeff": 0.045545,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.022815,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 9
     },
     "d8": {
       "coeff": 0.040082,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 9
     },
     "d11": {
       "coeff": 0.046389,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.023238,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 9
     },
     "d13": {
       "coeff": 0.040825,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 9
     },
     "d16": {
       "coeff": 0.034384,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d17": {
       "coeff": 0.017224,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 9
     },
     "d18": {
       "coeff": 0.030259,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 9
     },
     "d21": {
       "coeff": 0.045317,
-      "st_count": 1,
+      "st_count": 16,
       "wire_count": 1
     },
     "d22": {
       "coeff": 0.022551,
-      "st_count": 1,
+      "st_count": 16,
       "wire_count": 9
     },
     "d23": {
       "coeff": 0.038996,
-      "st_count": 1,
+      "st_count": 16,
       "wire_count": 9
     }
   },
@@ -4084,47 +4084,47 @@
     },
     "d6": {
       "coeff": 0.040618,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.036952,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d11": {
       "coeff": 0.053424,
-      "st_count": 1,
+      "st_count": 10,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.048602,
-      "st_count": 1,
+      "st_count": 10,
       "wire_count": 6
     },
     "d16": {
       "coeff": 0.023256,
-      "st_count": 1,
+      "st_count": 10,
       "wire_count": 1
     },
     "d17": {
       "coeff": 0.031415,
-      "st_count": 1,
+      "st_count": 10,
       "wire_count": 5
     },
     "d18": {
       "coeff": 0.037108,
-      "st_count": 1,
+      "st_count": 10,
       "wire_count": 5
     },
     "d19": {
       "coeff": 0.029198,
-      "st_count": 1,
+      "st_count": 10,
       "wire_count": 5
     },
     "d20": {
       "coeff": 0.052038,
-      "st_count": 1,
+      "st_count": 10,
       "wire_count": 10
     }
   },
@@ -4294,47 +4294,47 @@
     },
     "d6": {
       "coeff": 0.037403,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.035582,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d8": {
       "coeff": 0.037387,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d9": {
       "coeff": 0.028963,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d10": {
       "coeff": 0.047048,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 12
     },
     "d11": {
       "coeff": 0.030864,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.028056,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d16": {
       "coeff": 0.057511,
-      "st_count": 1,
+      "st_count": 16,
       "wire_count": 1
     },
     "d17": {
       "coeff": 0.052628,
-      "st_count": 1,
+      "st_count": 16,
       "wire_count": 6
     }
   },
@@ -4365,37 +4365,37 @@
   "POW 8xWS(26)+SIWRC(8PLUS)": {
     "d1": {
       "coeff": 0.034924,
-      "st_count": 8,
+      "st_count": 1,
       "wire_count": 1
     },
     "d2": {
       "coeff": 0.031772,
-      "st_count": 8,
+      "st_count": 1,
       "wire_count": 6
     },
     "d6": {
       "coeff": 0.059965,
-      "st_count": 8,
+      "st_count": 4,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.029622,
-      "st_count": 8,
+      "st_count": 4,
       "wire_count": 9
     },
     "d8": {
       "coeff": 0.050105,
-      "st_count": 8,
+      "st_count": 4,
       "wire_count": 9
     },
     "d11": {
       "coeff": 0.030359,
-      "st_count": 8,
+      "st_count": 4,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.02762,
-      "st_count": 8,
+      "st_count": 4,
       "wire_count": 6
     },
     "d16": {
@@ -4442,32 +4442,32 @@
     },
     "d6": {
       "coeff": 0.057169,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.028409,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 9
     },
     "d8": {
       "coeff": 0.049373,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 9
     },
     "d11": {
       "coeff": 0.0542,
-      "st_count": 1,
+      "st_count": 12,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.026934,
-      "st_count": 1,
+      "st_count": 12,
       "wire_count": 9
     },
     "d13": {
       "coeff": 0.046809,
-      "st_count": 1,
+      "st_count": 12,
       "wire_count": 9
     }
   },
@@ -4499,27 +4499,27 @@
     },
     "d6": {
       "coeff": 0.047661,
-      "st_count": 8,
+      "st_count": 1,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.035021,
-      "st_count": 8,
+      "st_count": 1,
       "wire_count": 7
     },
     "d8": {
       "coeff": 0.033855,
-      "st_count": 8,
+      "st_count": 1,
       "wire_count": 7
     },
     "d9": {
       "coeff": 0.025938,
-      "st_count": 8,
+      "st_count": 1,
       "wire_count": 7
     },
     "d10": {
       "coeff": 0.041352,
-      "st_count": 8,
+      "st_count": 1,
       "wire_count": 14
     },
     "d11": {
@@ -4611,22 +4611,22 @@
     },
     "d6": {
       "coeff": 0.07037,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.065558,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d11": {
       "coeff": 0.067415,
-      "st_count": 1,
+      "st_count": 12,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.062805,
-      "st_count": 1,
+      "st_count": 12,
       "wire_count": 6
     }
   },
@@ -4686,12 +4686,12 @@
     "d7": {
       "coeff": 0.026377,
       "st_count": 1,
-      "wire_count": 6
+      "wire_count": 9
     },
     "d8": {
       "coeff": 0.044638,
       "st_count": 1,
-      "wire_count": 6
+      "wire_count": 9
     },
     "d11": {
       "coeff": 0.047424,
@@ -4701,12 +4701,12 @@
     "d12": {
       "coeff": 0.023484,
       "st_count": 6,
-      "wire_count": 6
+      "wire_count": 9
     },
     "d13": {
       "coeff": 0.039946,
       "st_count": 6,
-      "wire_count": 6
+      "wire_count": 9
     },
     "__iwrc__": [
       "d6",
@@ -4720,73 +4720,73 @@
   "POWERACT 29SI(28mm이하)": {
     "d1": {
       "coeff": 0.027881,
-      "st_count": 29,
+      "st_count": 1,
       "wire_count": 1
     },
     "d2": {
       "coeff": 0.037661,
-      "st_count": 29,
-      "wire_count": 1
+      "st_count": 1,
+      "wire_count": 5
     },
     "d3": {
       "coeff": 0.044459,
-      "st_count": 29,
-      "wire_count": 1
+      "st_count": 1,
+      "wire_count": 5
     },
     "d4": {
       "coeff": 0.034993,
-      "st_count": 29,
-      "wire_count": 1
+      "st_count": 1,
+      "wire_count": 5
     },
     "d5": {
       "coeff": 0.061466,
-      "st_count": 29,
-      "wire_count": 1
+      "st_count": 1,
+      "wire_count": 10
     },
     "d6": {
       "coeff": 0.024739,
-      "st_count": 29,
+      "st_count": 6,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.033417,
-      "st_count": 29,
-      "wire_count": 1
+      "st_count": 6,
+      "wire_count": 5
     },
     "d8": {
       "coeff": 0.039449,
-      "st_count": 29,
-      "wire_count": 1
+      "st_count": 6,
+      "wire_count": 5
     },
     "d9": {
       "coeff": 0.03105,
-      "st_count": 29,
-      "wire_count": 1
+      "st_count": 6,
+      "wire_count": 5
     },
     "d10": {
       "coeff": 0.05454,
-      "st_count": 29,
-      "wire_count": 1
+      "st_count": 6,
+      "wire_count": 10
     },
     "d11": {
       "coeff": 0.030864,
-      "st_count": 29,
+      "st_count": 6,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.028056,
-      "st_count": 29,
-      "wire_count": 1
+      "st_count": 6,
+      "wire_count": 6
     },
     "d16": {
       "coeff": 0.057511,
-      "st_count": 29,
+      "st_count": 16,
       "wire_count": 1
     },
     "d17": {
       "coeff": 0.052628,
-      "st_count": 29,
-      "wire_count": 1
+      "st_count": 16,
+      "wire_count": 6
     }
   },
   "6xSF(19)+IWRC": {
@@ -4903,62 +4903,62 @@
     },
     "d6": {
       "coeff": 0.047446,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.023767,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 9
     },
     "d8": {
       "coeff": 0.041755,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 9
     },
     "d11": {
       "coeff": 0.048329,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.024209,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 9
     },
     "d13": {
       "coeff": 0.042532,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 9
     },
     "d16": {
       "coeff": 0.035816,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d17": {
       "coeff": 0.017941,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 9
     },
     "d18": {
       "coeff": 0.03152,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 9
     },
     "d21": {
       "coeff": 0.040982,
-      "st_count": 1,
+      "st_count": 18,
       "wire_count": 1
     },
     "d22": {
       "coeff": 0.020373,
-      "st_count": 1,
+      "st_count": 18,
       "wire_count": 9
     },
     "d23": {
       "coeff": 0.035145,
-      "st_count": 1,
+      "st_count": 18,
       "wire_count": 9
     }
   },
@@ -5028,37 +5028,37 @@
     },
     "d6": {
       "coeff": 0.056909,
-      "st_count": 1,
+      "st_count": 8,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.051778,
-      "st_count": 1,
+      "st_count": 8,
       "wire_count": 6
     },
     "d11": {
       "coeff": 0.031043,
-      "st_count": 1,
+      "st_count": 8,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.028244,
-      "st_count": 1,
+      "st_count": 8,
       "wire_count": 6
     },
     "d16": {
       "coeff": 0.057034,
-      "st_count": 1,
+      "st_count": 10,
       "wire_count": 1
     },
     "d17": {
       "coeff": 0.033786,
-      "st_count": 1,
+      "st_count": 10,
       "wire_count": 8
     },
     "d18": {
       "coeff": 0.06251,
-      "st_count": 1,
+      "st_count": 10,
       "wire_count": 8
     }
   },
@@ -5075,42 +5075,42 @@
     },
     "d6": {
       "coeff": 0.058568,
-      "st_count": 1,
+      "st_count": 7,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.054411,
-      "st_count": 1,
+      "st_count": 7,
       "wire_count": 6
     },
     "d11": {
       "coeff": 0.054265,
-      "st_count": 1,
+      "st_count": 7,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.050414,
-      "st_count": 1,
+      "st_count": 7,
       "wire_count": 6
     },
     "d16": {
       "coeff": 0.039714,
-      "st_count": 1,
+      "st_count": 7,
       "wire_count": 1
     },
     "d17": {
       "coeff": 0.036895,
-      "st_count": 1,
+      "st_count": 7,
       "wire_count": 6
     },
     "d21": {
       "coeff": 0.052156,
-      "st_count": 1,
+      "st_count": 18,
       "wire_count": 1
     },
     "d22": {
       "coeff": 0.047453,
-      "st_count": 1,
+      "st_count": 18,
       "wire_count": 6
     }
   },
@@ -5154,52 +5154,52 @@
     },
     "d6": {
       "coeff": 0.045871,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d7": {
       "coeff": 0.022978,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 9
     },
     "d8": {
       "coeff": 0.040368,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 9
     },
     "d11": {
       "coeff": 0.046721,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d12": {
       "coeff": 0.023404,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 9
     },
     "d13": {
       "coeff": 0.041117,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 9
     },
     "d16": {
       "coeff": 0.044102,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 1
     },
     "d17": {
       "coeff": 0.040976,
-      "st_count": 1,
+      "st_count": 6,
       "wire_count": 6
     },
     "d21": {
       "coeff": 0.057679,
-      "st_count": 1,
+      "st_count": 16,
       "wire_count": 1
     },
     "d22": {
       "coeff": 0.052622,
-      "st_count": 1,
+      "st_count": 16,
       "wire_count": 6
     }
   },
