@@ -1103,6 +1103,22 @@ function runCalc() {
     }, 30);
 }
 
+// 다층연 실적: 같은 도금·강도·로프경에서 완선경이 가장 가까운(±0.03mm) 실적 중 가장 많이 쓴 중간선
+function findMultiMid(ropeDia, wireDia, tsEff, isGalvanized) {
+    const rows = (AS.multiMid || {})[`${isGalvanized ? 'G' : 'U'}|${tsEff}|${ropeDia}`];
+    if (!rows) return null;
+    const near = rows.filter(r => Math.abs(r[0] - wireDia) <= 0.03);
+    if (!near.length) return null;
+    const sum = new Map();
+    for (const [d, mid, grade, n] of near) {
+        const k = mid + '|' + grade;
+        const v = sum.get(k) || { middle: mid.toFixed(1), grade, n: 0 };
+        v.n += n;
+        sum.set(k, v);
+    }
+    return [...sum.values()].sort((a, b) => b.n - a.n)[0];
+}
+
 function doCalc() {
     clearMsgs();
 
@@ -1258,10 +1274,21 @@ function doCalc() {
             w.orderWkg  = (w.totA / totalArea) * orderWkg;
             // 도금(G) 제품은 72계를 사용하지 않으므로 82로 대체
             const effGrade = (coating === 'G' && String(grade).includes('72')) ? '82' : grade;
-            const midInfo = findMiddleWire(w.wireDia, effGrade, tsEff, coating === 'G');
+            const actual  = /35/.test(struct) ? findMultiMid(dia, w.wireDia, tsEff, coating === 'G') : null;
+            w.fromActual  = !!actual;
+            const midInfo = actual || findMiddleWire(w.wireDia, effGrade, tsEff, coating === 'G');
             w.midWire   = midInfo ? midInfo.middle : null;
             w.grade     = midInfo ? (midInfo.grade || effGrade) : effGrade;
             w.yulchon   = !hasProductionHistory(w.wireDia, coating === 'G');
+        }
+
+        // 1x7 스트랜드의 심선은 TS검사를 하지 않으므로 같은 스트랜드 외측의 중간선·강종을 따라감
+        const strandOf = w => Math.floor((parseInt(w.key.slice(1)) - 1) / 5);
+        for (const core of wires) {
+            const strand = wires.filter(w => strandOf(w) === strandOf(core));
+            if (strand.length !== 2 || core !== strand[0] || core.wireCnt !== 1 || strand[1].wireCnt !== 6 || core.fromActual) continue;
+            core.midWire = strand[1].midWire;
+            core.grade   = strand[1].grade;
         }
 
         products.push({
@@ -1844,6 +1871,10 @@ async function autoLoadFiles() {
         const r = await fetch('middle_ts_spec.json?t=' + Date.now());
         if (r.ok) AS.midTsSpec = await r.json();
     } catch (e) { console.warn('middle_ts_spec 로드 실패:', e); }
+    try {
+        const r = await fetch('multilayer_mid.json?t=' + Date.now());
+        if (r.ok) AS.multiMid = await r.json();
+    } catch (e) { console.warn('multilayer_mid 로드 실패:', e); }
     const files = [
         { name: 'design_to_struct.json', handler: 'loadD2sByObj', cacheKey: 'dsr_d2s', type: 'ls' },
         { name: 'wire_design.json',      handler: 'loadWdByObj',  cacheKey: 'dsr_wd',  type: 'ls' },
