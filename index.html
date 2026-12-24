@@ -1286,7 +1286,7 @@ function doCalc() {
         const strandOf = w => Math.floor((parseInt(w.key.slice(1)) - 1) / 5);
         for (const core of wires) {
             const strand = wires.filter(w => strandOf(w) === strandOf(core));
-            if (strand.length !== 2 || core !== strand[0] || core.wireCnt !== 1 || strand[1].wireCnt !== 6 || core.fromActual) continue;
+            if (strand.length !== 2 || core !== strand[0] || core.wireCnt !== 1 || strand[1].wireCnt !== 6) continue;
             core.midWire = strand[1].midWire;
             core.grade   = strand[1].grade;
         }
